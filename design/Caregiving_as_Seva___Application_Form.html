@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply — Caregiving as Seva | Govardhan Skill Centre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="92ff90e50a10d53e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'saffron-orange': '#E8892B',
+        'deep-maroon': '#7A1F2B',
+        'cream': '#FFF8EC',
+        'leaf-green': '#4E7D3A',
+        'primary': '#7A1F2B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEC',
+        'on-primary-container': '#40000C',
+        'secondary': '#E8892B',
+        'on-secondary': '#2E1500',
+        'secondary-container': '#FFEDE2',
+        'on-secondary-container': '#2E1500',
+        'tertiary': '#4E7D3A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F7FFED',
+        'on-tertiary-container': '#052100',
+        'surface': '#FFF8EC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F0E4',
+        'surface-container': '#E8E2D6',
+        'on-surface': '#1E1B14',
+        'on-surface-variant': '#4A463E',
+        'outline': '#7B776D',
+        'outline-variant': '#CCC6BB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- CONTEXTUAL TASK-FLOW HEADER -->
+  <header class="bg-primary text-on-primary border-b border-outline-variant">
+    <div class="max-w-2xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../caregiving-as-seva/CaregivingAsSeva.html" class="inline-flex items-center gap-gutter-xs text-on-primary hover:text-secondary-container transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to Course</span>
+      </a>
+
+      <a href="tel:8329941460" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface text-primary hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined" aria-hidden="true">call</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">83299 41460</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-2xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+    <!-- PAGE INTRO -->
+    <section class="flex flex-col gap-gutter-sm">
+      <div>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container border border-secondary">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">event_available</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Batch starts 6 January 2027</span>
+        </span>
+      </div>
+
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+        Course Enrollment Application
+      </h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+        Fill in your details below to apply for the Elderly Caretaker certificate course at Govardhan EcoVillage, Palghar. Takes about 2 minutes.
+      </p>
+    </section>
+
+    <!-- APPLICATION FORM -->
+    <form id="enrollment-form" onsubmit="handleEnrollmentSubmit(event)" class="flex flex-col gap-gutter-lg">
+
+      <!-- 1. Personal Details -->
+      <section class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md shadow-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">person</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">1. Personal Details</h2>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Full Name *</span>
+          <input type="text" name="fullName" required placeholder="e.g. Aarav Patil" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+        </label>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Age (18–32 years) *</span>
+            <input type="number" name="age" min="18" max="35" required placeholder="e.g. 22" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Gender *</span>
+            <select name="gender" required class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              <option value>Select</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Mobile / WhatsApp Number *</span>
+          <input type="tel" name="phone" required placeholder="e.g. 98765 43210" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Town / District &amp; State *</span>
+          <input type="text" name="location" required placeholder="e.g. Palghar, Maharashtra" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+        </label>
+      </section>
+
+      <!-- 2. Education & Languages -->
+      <section class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md shadow-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-tertiary" aria-hidden="true">school</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">2. Education &amp; Languages</h2>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Highest Education *</span>
+          <select name="education" required class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option value>Select qualification</option>
+            <option value="10th">10th Pass</option>
+            <option value="12th">12th Pass</option>
+            <option value="graduate">Graduate / Diploma</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Languages you can speak</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Hindi" checked class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Hindi</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Marathi" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Marathi</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="English" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">English</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Gujarati" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Gujarati</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Bengali" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Bengali</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Oriya" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Oriya</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Telugu" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Telugu</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Kannada" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Kannada</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Tamil" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Tamil</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+              <input type="checkbox" name="lang" value="Malayalam" class="rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Malayalam</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Course Track & Financial Support -->
+      <section class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md shadow-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">calendar_month</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">3. Course Track &amp; Support</h2>
+        </div>
+
+        <fieldset class="flex flex-col gap-gutter-sm">
+          <legend data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface mb-gutter-xs">Preferred Track *</legend>
+          <label class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+            <input type="radio" name="track" value="full-time" checked class="mt-1 border-outline text-primary focus:ring-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary">2 Months Full-Time (Residential)</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Includes campus stay, prasadam, and daily EcoVillage seva.</span>
+            </div>
+          </label>
+          <label class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-surface-container-low border border-outline-variant cursor-pointer">
+            <input type="radio" name="track" value="part-time" class="mt-1 border-outline text-primary focus:ring-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary">3 Months Part-Time</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Contact Management for details.</span>
+            </div>
+          </label>
+        </fieldset>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Fee &amp; Scholarship Preference *</span>
+          <select name="feeSupport" required class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option value="full">Standard Fee (₹20,000)</option>
+            <option value="instalments">Need Easy Monthly Instalments</option>
+            <option value="scholarship">Request Need-Based Scholarship</option>
+          </select>
+        </label>
+
+        <label class="flex items-center gap-gutter-sm pt-gutter-xs cursor-pointer">
+          <input type="checkbox" name="hospitalTraining" class="rounded border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">I am interested in the optional hospital clinical training</span>
+        </label>
+      </section>
+
+      <!-- 4. Short Motivation & Readiness -->
+      <section class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md shadow-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-tertiary" aria-hidden="true">volunteer_activism</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">4. A Short Note</h2>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Why do you want to join Caregiving as Seva?</span>
+          <textarea name="motivation" rows="3" placeholder="Share a couple of lines in English, Hindi, or Marathi..." class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary"></textarea>
+        </label>
+
+        <label class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-secondary-container text-on-secondary-container border border-secondary cursor-pointer">
+          <input type="checkbox" required class="mt-1 rounded border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-secondary-container">
+            I am a devotee and follow the basic principles of Krishna Consciousness.
+          </span>
+        </label>
+      </section>
+
+      <!-- SUBMIT BUTTON -->
+      <div class="flex flex-col gap-gutter-sm">
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-secondary text-on-secondary hover:bg-primary hover:text-on-primary transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Application</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </button>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-center">
+          Questions before applying? Call or WhatsApp <a href="tel:8329941460" class="text-primary underline tabular-nums">83299 41460</a>.
+        </p>
+      </div>
+    </form>
+
+    <!-- CONFIRMATION STATE (SHOWN AFTER SUBMIT) -->
+    <section id="application-confirmation" hidden class="bg-tertiary-container text-on-tertiary-container rounded-xl p-gutter-xl border border-tertiary flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-tertiary" aria-hidden="true">check_circle</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-tertiary-container">
+          Application Received!
+        </h2>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-tertiary-container text-pretty">
+        Dhanyavaad, <strong id="confirm-name">applicant</strong>! Our Govardhan Skill Centre admissions team will call you within 48 hours for a friendly orientation conversation ahead of the 6 January 2027 batch.
+      </p>
+      <div class="flex flex-wrap gap-gutter-md pt-gutter-xs">
+        <a href="../caregiving-as-seva/CaregivingAsSeva.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:bg-tertiary transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Return to Course Page</span>
+        </a>
+        <a href="tel:8329941460" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-primary border border-outline-variant">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">83299 41460</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-surface-container-low border-t border-outline-variant py-gutter-lg">
+    <div class="max-w-2xl mx-auto px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+        Govardhan Skill Centre · Palghar, Maharashtra
+      </p>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary">
+        वसुधैव कुटुम्बकम् – The world is one family
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function handleEnrollmentSubmit(event) {
+      event.preventDefault();
+      const form = document.getElementById('enrollment-form');
+      const confirmation = document.getElementById('application-confirmation');
+      const nameInput = form.querySelector('input[name="fullName"]');
+      const confirmName = document.getElementById('confirm-name');
+
+      if (nameInput && confirmName && nameInput.value.trim()) {
+        confirmName.textContent = nameInput.value.trim();
+      }
+
+      form.setAttribute('hidden', '');
+      confirmation.removeAttribute('hidden');
+      confirmation.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  </script>
+
+
+</body></html>

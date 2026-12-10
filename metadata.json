@@ -1,0 +1,6 @@
+{
+  "name": "Caregiving as Seva — Govardhan Skill Centre",
+  "description": "Elderly Caretaker Certificate Training Course at Govardhan EcoVillage, Palghar. Learn a respected healthcare skill in a joyful, green ashram campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

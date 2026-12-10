@@ -1,0 +1,870 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caregiving as Seva — Govardhan Skill Centre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="92ff90e50a10d53e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'saffron-orange': '#E8892B',
+        'deep-maroon': '#7A1F2B',
+        'cream': '#FFF8EC',
+        'leaf-green': '#4E7D3A',
+        'primary': '#7A1F2B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEC',
+        'on-primary-container': '#40000C',
+        'secondary': '#E8892B',
+        'on-secondary': '#2E1500',
+        'secondary-container': '#FFEDE2',
+        'on-secondary-container': '#2E1500',
+        'tertiary': '#4E7D3A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F7FFED',
+        'on-tertiary-container': '#052100',
+        'surface': '#FFF8EC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F0E4',
+        'surface-container': '#E8E2D6',
+        'on-surface': '#1E1B14',
+        'on-surface-variant': '#4A463E',
+        'outline': '#7B776D',
+        'outline-variant': '#CCC6BB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen">
+
+  <main class="min-h-screen pb-24 md:pb-0">
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative bg-primary text-on-primary overflow-hidden">
+      <!-- Top Bar with Small Logo -->
+      <header class="relative z-20 max-w-6xl mx-auto px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between">
+        <div class="inline-flex items-center gap-gutter-sm bg-surface text-primary px-gutter-md py-gutter-xs rounded-full border border-outline-variant">
+          <span class="material-symbols-outlined text-tertiary" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Govardhan Skill Centre</span>
+        </div>
+        <a href="tel:8329941460" class="hidden sm:inline-flex items-center gap-gutter-xs text-on-primary hover:text-secondary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">83299 41460</span>
+        </a>
+      </header>
+
+      <!-- Full-width Hero Photo + Gradient Scrim -->
+      <div class="relative max-w-6xl mx-auto px-page-margin pb-gutter-xl pt-gutter-sm md:pt-gutter-md">
+        <div class="relative rounded-xl overflow-hidden border border-outline-variant bg-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvsBFfMpJ6PRZ2tWpmRYSN2jdKLKLOBIF7_OYshsFge4jzcC0lKF7_x9zKcGKUeaJbUg-GRpjyM1H-4SwKB3m7unGZECngOIV88Jf9Tfk8vMOHfC37CG1NLVCjVKABLtlmIihLnMmv-sQ8J4ymfv8m91-APy1rpqWOyXCtEwU923krrStUEp8X-vS_Hs8dWYTa9oRgu43P9K_9Z9lwb0kw5d6-Ev51EumZSt7Y8T5Ofw" alt="A smiling young Indian caregiver walking with an elderly man in a wheelchair along a sunlit garden path at Govardhan EcoVillage" class="w-full h-72 sm:h-96 md:h-[460px] object-cover object-center" data-stitch-original-src="8edc112b9e7beac2===../../images/hero_seva.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/70 to-transparent"></div>
+
+          <div class="relative md:absolute md:inset-x-0 md:bottom-0 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md bg-primary md:bg-transparent">
+            <!-- Badge -->
+            <div>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container border border-secondary">
+                <span class="material-symbols-outlined text-on-secondary-container" aria-hidden="true">event_available</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">New batch begins 6 January 2027</span>
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
+                Caregiving as Seva
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-primary-container text-pretty">
+                Elderly Caretaker Certificate Training Course at Govardhan EcoVillage, Palghar. Learn a respected healthcare skill in a joyful, green ashram campus.
+              </p>
+            </div>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#apply" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-secondary text-on-secondary hover:bg-surface hover:text-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply Now</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="tel:8329941460" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-surface-container-lowest text-primary hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Call 83299 41460</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. QUICK-FACTS STRIP (5 ICON CARDS) -->
+    <section aria-label="Course quick facts" class="max-w-6xl mx-auto px-page-margin py-gutter-xl">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">calendar_month</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Starts 6 Jan 2027</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2 months full-time or 3 months part-time track.</p>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span class="material-symbols-outlined text-tertiary" aria-hidden="true">verified</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Certified Course</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Recognised HMCGSSC / NSDC certification.</p>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">local_hospital</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Hospital Training</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Optional real-world clinical exposure included.</p>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span class="material-symbols-outlined text-tertiary" aria-hidden="true">payments</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">Fee ₹20,000</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Scholarships &amp; easy instalments available.</p>
+        </article>
+
+        <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex flex-col gap-gutter-sm h-full sm:col-span-2 lg:col-span-1 shadow-md">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">temple_hindu</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary">Prasadam &amp; Stay</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Wholesome sattvic meals and eco-campus lodging.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. WHY THIS IS SEVA -->
+    <section class="bg-surface-container-low py-section">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="max-w-3xl flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+            Why this is seva
+          </h2>
+          <blockquote class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm">
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-primary italic">
+              “Mātṛ-devo bhava, pitṛ-devo bhava”
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Revere your mother and father as the divine. Caring for elders is not just a job—it is sacred service offered with warmth, patience, and joy.
+            </p>
+          </blockquote>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">volunteer_activism</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Dignity in every gesture</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              You learn to serve elders the way you would care for your own grandparents—with respect, cheerfulness, and attentive listening.
+            </p>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary" aria-hidden="true">workspace_premium</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Skill meets spirit</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Hands-on healthcare training paired with morning mantra, nature walks, and a grounded lifestyle that keeps your own heart steady.
+            </p>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">groups</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Youthful community</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Train alongside motivated youth from across India in an energetic, substance-free, nature-rich ashram environment.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHAT YOU WILL LEARN (TWO-TAB LAYOUT) -->
+    <section class="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+          What you will learn
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+          Practical, confidence-building training split between clear classroom sessions and hands-on campus labs.
+        </p>
+      </div>
+
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="Curriculum modules" class="inline-flex flex-wrap p-gutter-xs rounded-full bg-surface-container-low border border-outline-variant self-start gap-gutter-xs">
+          <button role="tab" id="tab-theory" aria-selected="true" aria-controls="panel-theory" tabindex="0" onclick="switchCurriculumTab(&#39;theory&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Theory Classes (6)</span>
+          </button>
+          <button role="tab" id="tab-labs" aria-selected="false" aria-controls="panel-labs" tabindex="-1" onclick="switchCurriculumTab(&#39;labs&#39;)" class="px-gutter-lg py-gutter-sm rounded-full text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Practical Labs (7)</span>
+          </button>
+        </div>
+
+        <!-- Theory Panel (6 cards) -->
+        <div role="tabpanel" id="panel-theory" aria-labelledby="tab-theory" tabindex="0" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">psychology</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Understanding Ageing with Empathy</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Emotional needs, dignity, and gentle daily routines.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">monitor_heart</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Vital Signs &amp; Everyday Health</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Spotting early warning signs before they turn urgent.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">restaurant</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Sattvic Nutrition &amp; Hydration</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Senior-friendly meals, swallowing safety, and diet care.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">accessibility_new</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Safe Mobility &amp; Fall Prevention</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Protecting both the elder and your own back.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">neurology</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Memory Care &amp; Dementia Support</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Calm communication when memory fades.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">forum</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Communication &amp; Family Trust</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Clear updates with doctors, elders, and families.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Practical Labs Panel (7 cards) -->
+        <div role="tabpanel" id="panel-labs" aria-labelledby="tab-labs" tabindex="0" hidden class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">accessible</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Wheelchair &amp; Bed Transfers</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Smooth, safe lifting and turning techniques.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">spa</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Personal Hygiene &amp; Grooming</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bed-bath, oral care, and skin protection with dignity.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">bloodtype</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">BP, Sugar &amp; Pulse Checks</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Daily glucometer, oximeter, and BP cuff practice.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">medical_services</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">First Aid &amp; Emergency Response</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">CPR basics, choking response, and calm triage.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">self_improvement</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Physiotherapy &amp; Gentle Exercise</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Guided stretching, breathing, and joint mobility.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full shadow-md">
+            <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">medication</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Medication &amp; Charting Discipline</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Timely pill reminders and accurate daily logs.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-md p-gutter-lg border border-outline-variant flex items-start gap-gutter-md h-full sm:col-span-2 lg:col-span-1 shadow-md">
+            <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">favorite</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Devotional Listening &amp; Companionship</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Reading, kirtan, and joyful outdoor walks.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SEVA ACROSS GOVARDHAN ECOVILLAGE (6 PHOTO CARDS) -->
+    <section class="bg-surface-container-low py-section">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+            Seva across Govardhan EcoVillage
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+            Every week, students rotate through six vibrant campus sevas—building humility, teamwork, and real-world confidence.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDn2A1DiVj9X6_yKdfkVTDLq_d_nDLmYBR92IkQ_Bq3KIPRQFDX1PWo6U1zqH1kfMiq3-8-tv_3Qolb58wL9OmTiari7prl-ijAngEq30ptw8oj8XKItrIKBHh7_NIWeHhEXAjZgu_rCa5Gd_rwcdLcztWc5Ns8iKQg_vOYqRRrE0B9wZ2mbbV9RduALvT-7WzdHfc6_Nv7VPlgtdD59FPaYI3K66M7nfBkNXKSsYNhcKQP" alt="Sunlit stone temple courtyard with marigold garlands at Govardhan EcoVillage" class="w-full h-52 object-cover" data-stitch-original-src="7bd67c453a15ff76===../../images/seva_temple.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Temple seva</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Morning flower garlands, courtyard upkeep, and welcoming pilgrims.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD87gnE5rPDAt0Y13ZB6O1tXBajDPdX9aMnem2OE_-cPTcwoNNjhfqBCAGTRQnBCZdKKIBaLOR1e0DwfPUCvzuUqWGQU__tBTAf77z7YOTYaIzRj5MxmO87GskfdRsXP8gk4hXH70f4xYsyG8hZiOmcAlDXUztyogxoAH3aJd8iRsal5sqdk-ici51So0nhBXOSENbwQb9GI8ukJxu3oue7HpleQTMkcJ-NoVQ6g_SOxg" alt="Young Indian student guiding visitors along a green eco-village pathway" class="w-full h-52 object-cover" data-stitch-original-src="3629957a6667bcaf===../../images/seva_tour.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Govardhan tour seva</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Guiding guests through sustainable cottages and sacred groves.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcHzzLNxRWwqVN-mYVSDF_v1uPfDt5wH_AjkfHhtogDcdEbb483bpGt5kMm8MCEElEtvnIqiIpiCnztKP8LQ7FpaiQOSzCQ83iYVYTsExUzwmpGje6gxGIPlI-IGnMxzus4tmeluoTqodjgq8x3HCU8VzpJek8XPNrnWlfJph_nRNK3R-kIdq_cFGWxtOSp4foOBpB_DMcQd7btrmeybN7dI7MxRcQwDoeYwziytVlq-xxPQ" alt="Smiling young caregiver gently feeding an Indian Gir cow in the goshala" class="w-full h-52 object-cover" data-stitch-original-src="6b422e0a256bfa4f===../../images/seva_goshala.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Goshala seva</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Caring for indigenous Gir cows with calm, mindful hands.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB91SRR_TUhSc2XOrtTfXR6BnyE6Kit79FoTq3wSAoLdnffZaU_VpkMaLQs5Fx5lBEVOqkjvYhQUJcrcoFXUIeY1p1LLHBl8VENm09QEjj8q8QPE7kUUSa0fdT4k3uUvR7YRAsDbC-Z57AmGetQcHIt1CQxVNGjjGrTYaCV2jfV3XwdhEtlooOD-HG3V8oi6Ci6G664tRQ_Gl2bZwKDeuxisqhA_wpJvLkMipNzO_rYXmoX_w" alt="Smiling Indian volunteers preparing fresh vegetarian prasadam in a clean ashram kitchen" class="w-full h-52 object-cover" data-stitch-original-src="21adcffb86d4f9e1===../../images/seva_kitchen.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Kitchen seva</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Preparing and serving wholesome, warm prasadam together.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD06LXKGzheSEfxKJRLosQaIZXx4kcza4-upNEFrTFtyujhZhZc_3MSFP0RguPb-8a5M-UJ9vwX7QMxuMMSSuRljBp6nMtdI7xDqbC4fOk9nkIMLYWPg_rCZGaY90nqUYxpJeNWpG0CuMeg5pueOvngbbBcEJeyXBOfjh1trZjcYa5oHItLsonAwcXLdSJX3Z4YEibYPSy-kPFb1AS1w9mOrDZXrZD7i2XX_fQrjWJKeKq6p0hg" alt="Young caregiver sharing a warm moment with an elderly Vaishnava resident on a garden veranda" class="w-full h-52 object-cover" data-stitch-original-src="280bded090dde025===../../images/seva_vaishnava.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Varishta Vaishnava seva</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Real companionship and daily care for senior ashram elders.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDge0w5_1-gcLJ5RvDR5ZmoCHmr8tQyPpzSTiWE-N7qbgRsyGxczAc3AU4ekMFq2sUc0L-0jCiWp3P1u8UYGHK3BuvaRyIMSliux3A2pyn_mC3C4ZzOS650qlInBrUYrjc9DYf7bPOCzWpsPGGL5i45UsX23OhqULYAROWuzptwTLD0Xvni7AuGo6ywpok8JV1XejdacBlrZCjS-G5tusvZD061RCIuoEjbB-wT6VOAR7yT" alt="Cheerful young student tending to animals in a green eco-farm sanctuary" class="w-full h-52 object-cover" data-stitch-original-src="c18de475b7eb08b2===../../images/seva_petfarm.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Pet farm seva</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tending to rescued farm animals and joyful nature education.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LIFE AT GOVARDHAN (PHOTO COLLAGE) -->
+    <section class="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+          Life at Govardhan
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+          A spiritual retreat meets a lively youth sports campus. Fresh air, early mornings, and friendships that last for life.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGf196PAVNZBCXzUYzwBrI3uIuMWIorCM1cMgfd6TJXFWAVN0C054s9_TwzjwvK2EYyO1b3CF_DNZ2Ov_LtA2WrbOt1APqI6nREbx2OzEun0HaCeo-vGt-LxKMfkH39wd0x_9NuAf6Fkncbt-9ngBX87EUotitf5ZqasmMfWfjC-4xnviwnPHLm7u4bknra4DfJDXFJflXf3dX9yziZDB-A3ZRDXcCHmU9l28opY-TSYOhiIcLlh7c_w" alt="Students bird-watching at sunrise beside a lotus lake with misty hills" class="w-full h-56 object-cover" data-stitch-original-src="47f43c2e5b2adc61===../../images/life_birdwatching.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Sunrise bird-watching by the lake</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Quiet mornings spotting kingfishers and lotuses at dawn.</p>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4yfFjzt0vY51XCfpZo4mc2EPqsNz0wmkxUT-Tfbs4ltdvP3hVH-IujLkQdpmyP8ck5Z8LW1Ma8ML3l58QDSzg5nsLhkoKGbmxdxEaO4OExKC_3PX5BBR0dCxYQJRwjwW4YzSV-H9A7abmH5CIvSdmnwnSv8IRwV8X3JwhkiHPZVcndOeHH51c1618fKBPaPHzXGlgKYvFsKPtJiQlQrpKHW-mbaJ9LPK8MCvB0YGzKA" alt="Young Indian students practicing morning yoga on green grass under banyan trees" class="w-full h-56 object-cover" data-stitch-original-src="46629d1cf5a423c7===../../images/life_yoga.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Yoga &amp; open gym</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Daily stretching, strength training, and pranayama under the trees.</p>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant flex flex-col h-full shadow-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6W7noqXscOR1zh1UN55cpfgt8Jl_XfFMdx0GUoS7Am-TeJoqmNEJbNwnTvXnCiTN-QCdg_jcAiDqsYeg29284gtIIfM5oEvuMz0Y3p036U0eqh5MHVmqie54OPhcKUIcDRYVhB2_67hrRPTxnWx1FO28rqQYQTzJoTbTIo2i8_PZ8OWqz1jylu6e_AEaKGk9Gb-ra-mgWiEJWuK2KpN5K426zSG57bHETr275is7Xu15Y" alt="Students playing basketball and pickleball on an outdoor campus court at golden hour" class="w-full h-56 object-cover" data-stitch-original-src="a836c6c64f3edd04===../../images/life_sports.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">Evening basketball &amp; pickleball</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Friendly matches every evening before sunset kirtan.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. THE STAMINA CHALLENGE (DARK MAROON BANNER) -->
+    <section class="bg-primary text-on-primary py-section">
+      <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary self-start">
+            <span class="material-symbols-outlined text-on-secondary" aria-hidden="true">hiking</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Campus Fitness Tradition</span>
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">
+            The Stamina Challenge
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-primary-container text-pretty">
+            Great caregivers need strong bodies and steady breath. Every batch takes on our signature Sahyadri mountain trek and ghat-side lake swimming—building real endurance together.
+          </p>
+          <div class="flex flex-wrap gap-gutter-md pt-gutter-xs">
+            <div class="inline-flex items-center gap-gutter-sm bg-surface-container-lowest text-primary px-gutter-md py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">landscape</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Sahyadri Mountain Trek</span>
+            </div>
+            <div class="inline-flex items-center gap-gutter-sm bg-surface-container-lowest text-primary px-gutter-md py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined text-tertiary" aria-hidden="true">pool</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Ghat-side Swimming</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden border border-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4bGgTOV_WpGspI2cZnJBUvK9mWD_LOHvYGXCy2ojrS5ESNGra9sa524VH3JpPvTzx2uw4UzPwU4Gqsw-UmmGC9XmrzSNQd_kNL4UrykeZ7XndSe8LgZDq1b2B1mN3liJP8qgY0Vj4g_FETgaN5PYfw0-x2kfPrVzVNm0wzTpJFx6Q9-NeXQsUb6Ur65tCcw2sx9nI5fVzbBUMd5EEutyIK5OdRFyf3rDuUJ0hd8nf4INYFQ" alt="Smiling young Indian students hiking along a green Sahyadri mountain ridge overlooking a lake" class="w-full h-64 md:h-80 object-cover" data-stitch-original-src="284159710978a01e===../../images/stamina_trek.jpg">
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. YOUR FUTURE (CAREER TIMELINE + 2 HIGHLIGHT CARDS) -->
+    <section class="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+          Your Future
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+          Start with a respected certificate and grow step by step into leadership, community health, or global opportunities.
+        </p>
+      </div>
+
+      <!-- Career Path Timeline -->
+      <div class="bg-surface-container-low rounded-lg p-gutter-lg border border-outline-variant">
+        <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+          <li class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary text-on-secondary shrink-0 font-label text-label-sm tabular-nums">1</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Caregiver</span>
+          </li>
+          <li class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary text-on-secondary shrink-0 font-label text-label-sm tabular-nums">2</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Senior Caregiver</span>
+          </li>
+          <li class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-tertiary text-on-tertiary shrink-0 font-label text-label-sm tabular-nums">3</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Team Leader</span>
+          </li>
+          <li class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-tertiary text-on-tertiary shrink-0 font-label text-label-sm tabular-nums">4</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Care Coordinator</span>
+          </li>
+          <li class="bg-surface-container-lowest rounded-md p-gutter-md border border-outline-variant flex items-center gap-gutter-sm sm:col-span-2 lg:col-span-1">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary shrink-0 font-label text-label-sm tabular-nums">5</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Trainer</span>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Two Highlight Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <article class="bg-tertiary-container text-on-tertiary-container rounded-lg p-gutter-lg border border-tertiary flex flex-col gap-gutter-sm h-full shadow-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-tertiary" aria-hidden="true">hub</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-tertiary-container">A seva network across India</h3>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-tertiary-container text-pretty">
+            Join a growing nationwide mission delivering preventive health care and dignified elder support for Vaishnava families and senior devotees across India.
+          </p>
+        </article>
+
+        <article class="bg-secondary-container text-on-secondary-container rounded-lg p-gutter-lg border border-secondary flex flex-col gap-gutter-sm h-full shadow-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">public</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-secondary-container">Beyond India</h3>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-secondary-container text-pretty">
+            Certified caregivers who go on to learn German or Japanese open doors to high-demand overseas elder-care careers with strong earnings.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. WHO CAN APPLY & FEES & SUPPORT -->
+    <section class="bg-surface-container-low py-section">
+      <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Who can apply checklist -->
+        <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md h-full shadow-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Who can apply</h2>
+          <ul class="flex flex-col gap-gutter-md">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Young men &amp; women (18 years and above) with genuine care for elders.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Education: minimum 5th Pass, with relevant job experience (Please note: the job enrollment &amp; designation is based on qualification &amp; experience).</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Physically active and ready for early mornings, yoga, and outdoor seva.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-tertiary shrink-0" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Comfortable living in a simple, sattvic, substance-free campus.</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Fees & support card -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col justify-between gap-gutter-md h-full shadow-md">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Fees &amp; support</h2>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">
+                ₹20,000 Total
+              </span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              Your fee covers certified instruction, practical labs, campus accommodation, and daily sattvic prasadam throughout the programme.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              <strong>Need financial help?</strong> Need-based scholarships and flexible monthly instalments are available so no sincere student is turned away.
+            </p>
+          </div>
+          <footer class="pt-gutter-sm">
+            <a href="tel:8329941460" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-secondary text-on-secondary hover:bg-primary hover:text-on-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Ask About Scholarships</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. SAID PLAINLY (SOFT BORDERED HONEST NOTE) -->
+    <section class="max-w-4xl mx-auto px-page-margin py-gutter-xl">
+      <aside class="bg-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl border border-outline flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">campaign</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Said plainly</h2>
+        </div>
+        <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface text-pretty">
+          Elderly caregiving is real, physical, heartfelt work—not an easy desk job. Some days call for patience, early mornings, and humble hands. If you are ready to work hard, stay cheerful, and treat elders as family, this course will shape your character and give you a proud livelihood for life.
+        </p>
+      </aside>
+    </section>
+
+    <!-- 11. HOW TO JOIN (3 NUMBERED STEPS + CLOSING CTA) -->
+    <section id="apply" class="max-w-6xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm max-w-2xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+          How to join
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant">
+          Three simple steps to reserve your seat for the 6 January 2027 batch.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary font-label text-label-lg tabular-nums">1</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Reach out to our team</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Call or message 83299 41460, or submit your details below.</p>
+        </article>
+
+        <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary text-on-secondary font-label text-label-lg tabular-nums">2</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Friendly orientation chat</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">We talk with you and your family about campus life and scholarships.</p>
+        </article>
+
+        <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm h-full shadow-md">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-tertiary text-on-tertiary font-label text-label-lg tabular-nums">3</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Arrive by 6 Jan 2027</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Confirm your seat and step into your new life at Govardhan EcoVillage.</p>
+        </article>
+      </div>
+
+      <!-- Large Closing CTA Card -->
+      <div class="bg-primary text-on-primary rounded-xl p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-xl">
+          <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">
+            Ready to begin your seva journey?
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-container text-pretty">
+            Seats for the 6 January 2027 batch are limited. Tap Apply Now or call us today.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+          <button type="button" onclick="openApplyConfirm()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-secondary text-on-secondary hover:bg-surface hover:text-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply Now</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </button>
+          <a href="tel:8329941460" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-surface-container-lowest text-primary hover:bg-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">83299 41460</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Inline Application Form (revealed on Apply Now click) -->
+      <div id="apply-form-box" hidden class="bg-surface-container-lowest rounded-xl p-gutter-lg border border-secondary flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Quick Application — 6 January 2027 Batch</h3>
+          <button type="button" onclick="closeApplyConfirm()" aria-label="Close application form" class="p-gutter-xs rounded-full text-on-surface-variant hover:text-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form onsubmit="submitApplication(event)" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-end">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Full Name</span>
+            <input type="text" required placeholder="e.g. Aarav Patil" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Phone / WhatsApp Number</span>
+            <input type="tel" required placeholder="e.g. 98765 43210" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary tabular-nums">
+          </label>
+          <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:bg-tertiary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Interest</span>
+          </button>
+        </form>
+        <p id="apply-success-msg" hidden data-design-text-token="body-md" class="font-body text-body-md text-tertiary">
+          Dhanyavaad! Your interest is noted—our Govardhan Skill Centre team will call you shortly.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="max-w-4xl mx-auto px-page-margin pb-section flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+          Frequently asked questions
+        </h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          Quick answers for students and parents.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-md overflow-hidden" open>
+          <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Is there a scholarship?</span>
+            <span class="material-symbols-outlined text-primary shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Yes—need-based scholarships are available for sincere students so finances never hold you back. Call 83299 41460 or mention it when you apply.
+            </p>
+          </div>
+        </details>
+
+        <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Can I pay in instalments?</span>
+            <span class="material-symbols-outlined text-primary shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Yes—the ₹20,000 course fee can be paid in easy monthly instalments. Our team will help you set up a comfortable schedule during your orientation call.
+            </p>
+          </div>
+        </details>
+
+        <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Is accommodation provided?</span>
+            <span class="material-symbols-outlined text-primary shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Yes—clean residential hostel accommodation and daily sattvic prasadam at Govardhan EcoVillage are included for full-time students, with hostel check-in on 4th or 5th January 2027.
+            </p>
+          </div>
+        </details>
+
+        <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant shadow-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary">What certificate will I get?</span>
+            <span class="material-symbols-outlined text-primary shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              You will receive a recognised Elderly Caretaker certificate under HMCGSSC / NSDC, preparing you for caregiving roles across India and overseas after language training.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer class="bg-surface-container-low border-t border-outline-variant py-gutter-xl pb-28 md:pb-gutter-xl">
+    <div class="max-w-6xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Govardhan Skill Centre</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Govardhan EcoVillage, Galtare, Wada, Palghar, Maharashtra 421303
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface tabular-nums">
+          Admissions &amp; Enquiries: <a href="tel:8329941460" class="text-primary underline">83299 41460</a>
+        </p>
+      </div>
+
+      <div class="flex flex-col md:items-end gap-gutter-xs">
+        <p data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">
+          वसुधैव कुटुम्बकम् – The world is one family
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Caregiving as Seva · Batch starts 6 January 2027
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP / CALL BUTTON ON MOBILE -->
+  <a href="https://wa.me/918329941460" aria-label="WhatsApp or Call 83299 41460" class="md:hidden fixed bottom-20 right-4 z-40 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-tertiary text-on-tertiary border border-surface-container-lowest">
+    <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+    <span data-design-text-token="label-sm" class="font-label text-label-sm">WhatsApp</span>
+  </a>
+
+  <!-- STICKY APPLY NOW BAR ON MOBILE -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-sm flex items-center gap-gutter-sm">
+    <a href="tel:8329941460" aria-label="Call 83299 41460" class="inline-flex items-center justify-center w-12 h-11 rounded-full bg-surface-container-low text-primary border border-outline-variant shrink-0">
+      <span class="material-symbols-outlined" aria-hidden="true">call</span>
+    </a>
+    <a href="#apply" onclick="openApplyConfirm()" class="flex-1 inline-flex items-center justify-center gap-gutter-sm py-gutter-sm px-gutter-lg rounded-full bg-secondary text-on-secondary">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply Now</span>
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+
+  <script>
+    function switchCurriculumTab(tab) {
+      const theoryTab = document.getElementById('tab-theory');
+      const labsTab = document.getElementById('tab-labs');
+      const theoryPanel = document.getElementById('panel-theory');
+      const labsPanel = document.getElementById('panel-labs');
+
+      if (tab === 'theory') {
+        theoryTab.setAttribute('aria-selected', 'true');
+        theoryTab.setAttribute('tabindex', '0');
+        theoryTab.className = 'px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary transition-colors duration-state-change ease-state-change';
+
+        labsTab.setAttribute('aria-selected', 'false');
+        labsTab.setAttribute('tabindex', '-1');
+        labsTab.className = 'px-gutter-lg py-gutter-sm rounded-full text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change';
+
+        theoryPanel.removeAttribute('hidden');
+        labsPanel.setAttribute('hidden', '');
+      } else {
+        labsTab.setAttribute('aria-selected', 'true');
+        labsTab.setAttribute('tabindex', '0');
+        labsTab.className = 'px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary transition-colors duration-state-change ease-state-change';
+
+        theoryTab.setAttribute('aria-selected', 'false');
+        theoryTab.setAttribute('tabindex', '-1');
+        theoryTab.className = 'px-gutter-lg py-gutter-sm rounded-full text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change';
+
+        labsPanel.removeAttribute('hidden');
+        theoryPanel.setAttribute('hidden', '');
+      }
+    }
+
+    function openApplyConfirm() {
+      const box = document.getElementById('apply-form-box');
+      if (box) {
+        box.removeAttribute('hidden');
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    function closeApplyConfirm() {
+      const box = document.getElementById('apply-form-box');
+      if (box) box.setAttribute('hidden', '');
+    }
+
+    function submitApplication(event) {
+      event.preventDefault();
+      const msg = document.getElementById('apply-success-msg');
+      if (msg) msg.removeAttribute('hidden');
+    }
+  </script>
+
+
+</body></html>
