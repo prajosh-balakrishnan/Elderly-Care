@@ -154,14 +154,14 @@ export const en: SiteTranslations = {
       "Your training is woven into the life of one of India's most beautiful spiritual eco-communities. Each seva is a blissful engagement in its own right.",
     cards: [
       {
-        title: 'Temple seva',
+        title: 'Setting Morning intention',
         description:
-          'begin the day with mangala-arati, flower garlands and kirtan at the Radha-Vrindavan Bihari temple.',
+          'Begin the day practicing mindfulness, meditation, mantra chanting, yoga or brisk walking.',
       },
       {
-        title: 'Govardhan tour seva',
+        title: 'Evening reflection',
         description:
-          'guide visitors around the sacred replica of Govardhan Hill, the ghats and the eco-projects, and share the pastimes as you walk.',
+          "Participate in the Yamuna Aarthi. Share prasad together, reflect, and share individual perspectives on the day's learnings from the course and the spiritual sessions.",
       },
       {
         title: 'Goshala seva',
@@ -235,7 +235,7 @@ export const en: SiteTranslations = {
       {
         title: 'A seva network across India',
         description:
-          'we are building a model of preventive health care for Vaishnavas around the country. Graduates who are inclined to serve will help manage these caregiver services in temple communities nationwide.',
+          'we are building a model of preventive health care for Senior Vaishnavas around the country. Graduates who are inclined to serve will help manage these services and care at Vaishnava communities nationwide.',
       },
       {
         title: 'Beyond India',

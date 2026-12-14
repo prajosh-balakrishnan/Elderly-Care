@@ -37,12 +37,12 @@ export interface CareerStep {
 }
 
 export const HERO_IMAGE = {
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrAvsBFfMpJ6PRZ2tWpmRYSN2jdKLKLOBIF7_OYshsFge4jzcC0lKF7_x9zKcGKUeaJbUg-GRpjyM1H-4SwKB3m7unGZECngOIV88Jf9Tfk8vMOHfC37CG1NLVCjVKABLtlmIihLnMmv-sQ8J4ymfv8m91-APy1rpqWOyXCtEwU923krrStUEp8X-vS_Hs8dWYTa9oRgu43P9K_9Z9lwb0kw5d6-Ev51EumZSt7Y8T5Ofw',
+  src: '/src/assets/images/hero_seva_caregiver_1797244000041.jpg',
   alt: 'A smiling young Indian caregiver walking with an elderly man in a wheelchair along a sunlit garden path at Govardhan EcoVillage',
 };
 
 export const STAMINA_IMAGE = {
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrA4bGgTOV_WpGspI2cZnJBUvK9mWD_LOHvYGXCy2ojrS5ESNGra9sa524VH3JpPvTzx2uw4UzPwU4Gqsw-UmmGC9XmrzSNQd_kNL4UrykeZ7XndSe8LgZDq1b2B1mN3liJP8qgY0Vj4g_FETgaN5PYfw0-x2kfPrVzVNm0wzTpJFx6Q9-NeXQsUb6Ur65tCcw2sx9nI5fVzbBUMd5EEutyIK5OdRFyf3rDuUJ0hd8nf4INYFQ',
+  src: '/src/assets/images/stamina_sahyadri_trek_1797244002513.jpg',
   alt: 'Smiling young Indian students hiking along a green Sahyadri mountain ridge overlooking a lake',
 };
 
@@ -194,35 +194,35 @@ export const PRACTICAL_LABS: CurriculumItem[] = [
 
 export const SEVA_CARDS: PhotoCardItem[] = [
   {
-    src: '/images/seva_temple.jpg',
-    alt: 'Devotee standing before the carved red sandstone temple tower at Govardhan EcoVillage',
-    title: 'Temple seva',
+    src: '/src/assets/images/seva_temple_courtyard_1797244000302.jpg',
+    alt: 'Sunlit stone temple courtyard with marigold garlands at Govardhan EcoVillage',
+    title: 'Setting Morning intention',
     description:
-      'begin the day with mangala-arati, flower garlands and kirtan at the Radha-Vrindavan Bihari temple.',
+      'Begin the day practicing mindfulness, meditation, mantra chanting, yoga or brisk walking.',
     fallbackIcon: 'temple_hindu',
     objectPositionClass: 'object-center',
   },
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrD87gnE5rPDAt0Y13ZB6O1tXBajDPdX9aMnem2OE_-cPTcwoNNjhfqBCAGTRQnBCZdKKIBaLOR1e0DwfPUCvzuUqWGQU__tBTAf77z7YOTYaIzRj5MxmO87GskfdRsXP8gk4hXH70f4xYsyG8hZiOmcAlDXUztyogxoAH3aJd8iRsal5sqdk-ici51So0nhBXOSENbwQb9GI8ukJxu3oue7HpleQTMkcJ-NoVQ6g_SOxg',
-    alt: 'Young Indian student guiding visitors along a green eco-village pathway at Govardhan EcoVillage',
-    title: 'Govardhan tour seva',
+    src: '/src/assets/images/seva_evening_reflection_1797246409013.jpg',
+    alt: 'Young Indian students holding glowing Yamuna Aarthi lamps beside a carved sandstone river ghat pavilion at dusk',
+    title: 'Evening reflection',
     description:
-      'guide visitors around the sacred replica of Govardhan Hill, the ghats and the eco-projects, and share the pastimes as you walk.',
+      "Participate in the Yamuna Aarthi. Share prasad together, reflect, and share individual perspectives on the day's learnings from the course and the spiritual sessions.",
     fallbackIcon: 'eco',
-    objectPositionClass: 'object-top',
+    objectPositionClass: 'object-center',
   },
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrCcHzzLNxRWwqVN-mYVSDF_v1uPfDt5wH_AjkfHhtogDcdEbb483bpGt5kMm8MCEElEtvnIqiIpiCnztKP8LQ7FpaiQOSzCQ83iYVYTsExUzwmpGje6gxGIPlI-IGnMxzus4tmeluoTqodjgq8x3HCU8VzpJek8XPNrnWlfJph_nRNK3R-kIdq_cFGWxtOSp4foOBpB_DMcQd7btrmeybN7dI7MxRcQwDoeYwziytVlq-xxPQ',
+    src: '/src/assets/images/seva_goshala_cow_1797244001694.jpg',
     alt: 'Smiling young caregiver gently feeding an Indian Gir cow in the goshala',
     title: 'Goshala seva',
     description:
       'feed, brush and care for the cows. It is quietly healing for the caregiver too.',
     fallbackIcon: 'pets',
-    objectPositionClass: 'object-center',
+    objectPositionClass: 'object-top',
   },
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrB91SRR_TUhSc2XOrtTfXR6BnyE6Kit79FoTq3wSAoLdnffZaU_VpkMaLQs5Fx5lBEVOqkjvYhQUJcrcoFXUIeY1p1LLHBl8VENm09QEjj8q8QPE7kUUSa0fdT4k3uUvR7YRAsDbC-Z57AmGetQcHIt1CQxVNGjjGrTYaCV2jfV3XwdhEtlooOD-HG3V8oi6Ci6G664tRQ_Gl2bZwKDeuxisqhA_wpJvLkMipNzO_rYXmoX_w',
-    alt: 'Smiling Indian volunteers preparing fresh vegetarian prasadam in a clean ashram kitchen',
+    src: '/src/assets/images/seva_kitchen_ishwad_1797246723701.jpg',
+    alt: 'Smiling Indian volunteers wearing white ISHWAD Culinary Institute aprons preparing fresh vegetarian prasadam in a clean ashram kitchen',
     title: 'Kitchen seva',
     description:
       'cook and serve prasadam for hundreds, the best training in hygiene, teamwork and love.',
@@ -230,7 +230,7 @@ export const SEVA_CARDS: PhotoCardItem[] = [
     objectPositionClass: 'object-top',
   },
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrD06LXKGzheSEfxKJRLosQaIZXx4kcza4-upNEFrTFtyujhZhZc_3MSFP0RguPb-8a5M-UJ9vwX7QMxuMMSSuRljBp6nMtdI7xDqbC4fOk9nkIMLYWPg_rCZGaY90nqUYxpJeNWpG0CuMeg5pueOvngbbBcEJeyXBOfjh1trZjcYa5oHItLsonAwcXLdSJX3Z4YEibYPSy-kPFb1AS1w9mOrDZXrZD7i2XX_fQrjWJKeKq6p0hg',
+    src: '/src/assets/images/seva_vaishnava_veranda_1797244002502.jpg',
     alt: 'Young caregiver sharing a warm conversation with an elderly Vaishnava resident on a garden veranda',
     title: 'Varishta Vaishnava seva',
     description:
@@ -239,47 +239,47 @@ export const SEVA_CARDS: PhotoCardItem[] = [
     objectPositionClass: 'object-top',
   },
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrDge0w5_1-gcLJ5RvDR5ZmoCHmr8tQyPpzSTiWE-N7qbgRsyGxczAc3AU4ekMFq2sUc0L-0jCiWp3P1u8UYGHK3BuvaRyIMSliux3A2pyn_mC3C4ZzOS650qlInBrUYrjc9DYf7bPOCzWpsPGGL5i45UsX23OhqULYAROWuzptwTLD0Xvni7AuGo6ywpok8JV1XejdacBlrZCjS-G5tusvZD061RCIuoEjbB-wT6VOAR7yT',
-    alt: 'Cheerful young student tending to animals in the green Govardhan pet farm sanctuary',
+    src: '/src/assets/images/seva_pet_farm_1797246409236.jpg',
+    alt: 'Cheerful young student gently feeding rescued goats and white rabbits on the green grass at an eco-farm sanctuary',
     title: 'Pet farm seva',
     description: 'spend gentle time caring for the animals in the pet farm.',
     fallbackIcon: 'nature',
-    objectPositionClass: 'object-top',
+    objectPositionClass: 'object-center',
   },
 ];
 
 export const LIFE_CARDS: PhotoCardItem[] = [
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrAGf196PAVNZBCXzUYzwBrI3uIuMWIorCM1cMgfd6TJXFWAVN0C054s9_TwzjwvK2EYyO1b3CF_DNZ2Ov_LtA2WrbOt1APqI6nREbx2OzEun0HaCeo-vGt-LxKMfkH39wd0x_9NuAf6Fkncbt-9ngBX87EUotitf5ZqasmMfWfjC-4xnviwnPHLm7u4bknra4DfJDXFJflXf3dX9yziZDB-A3ZRDXcCHmU9l28opY-TSYOhiIcLlh7c_w',
-    alt: 'Students bird-watching at sunrise beside a lotus lake with misty hills',
+    src: '/src/assets/images/life_sunrise_birdwatching_1797246409468.jpg',
+    alt: 'Indian students bird-watching with binoculars at sunrise beside a lotus lake framed by misty Sahyadri hills',
     title: 'Sunrise bird-watching by the lakeside',
     description: 'Quiet mornings beside the lakeside watching birds wake up across the hills.',
     fallbackIcon: 'wb_twilight',
-    objectPositionClass: 'object-top',
+    objectPositionClass: 'object-center',
   },
   {
-    src: '/images/life_yoga.jpg',
-    alt: 'Community gathered in a sunlit wooden yoga hall looking out over the green Sahyadri mountains at Govardhan EcoVillage',
+    src: '/src/assets/images/life_yoga_garden_1797246408780.jpg',
+    alt: 'Young Indian students practicing morning yoga on green grass under spreading banyan trees',
     title: 'Daily yoga or a workout in the open-air gym',
     description: 'Morning yoga, breathwork, and outdoor strength training in fresh mountain air.',
     fallbackIcon: 'self_improvement',
     objectPositionClass: 'object-center',
   },
   {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrD6W7noqXscOR1zh1UN55cpfgt8Jl_XfFMdx0GUoS7Am-TeJoqmNEJbNwnTvXnCiTN-QCdg_jcAiDqsYeg29284gtIIfM5oEvuMz0Y3p036U0eqh5MHVmqie54OPhcKUIcDRYVhB2_67hrRPTxnWx1FO28rqQYQTzJoTbTIo2i8_PZ8OWqz1jylu6e_AEaKGk9Gb-ra-mgWiEJWuK2KpN5K426zSG57bHETr275is7Xu15Y',
-    alt: 'Students playing basketball and pickleball on an outdoor campus court at golden hour',
+    src: '/src/assets/images/life_campus_sports_1797246407655.jpg',
+    alt: 'Joyful Indian students playing basketball on an outdoor campus court at sunset with Sahyadri hills behind',
     title: 'Evening games of basketball and pickleball with fellow students',
     description: 'Energetic friendly matches on campus courts every evening.',
     fallbackIcon: 'sports_basketball',
-    objectPositionClass: 'object-top',
+    objectPositionClass: 'object-center',
   },
   {
-    src: '/images/life_community.jpg',
-    alt: 'Smiling students and community members gathered together in front of the green Sahyadri hills at Govardhan EcoVillage',
+    src: '/assets/aistudio/The_Caregiver_group_3f458bf4.jpeg',
+    alt: 'Caregivers in uniform seated and standing together with senior Vaishnavas in a warm community hall',
     title: 'Kirtan evenings and prasadam with the community',
     description: 'Joyful kirtan, warm fellowship, and shared prasadam with the EcoVillage family.',
     fallbackIcon: 'music_note',
-    objectPositionClass: 'object-top',
+    objectPositionClass: 'object-center',
   },
 ];
 

@@ -217,7 +217,7 @@ export default function App() {
                 loading="eager"
                 fetchPriority="high"
                 fallbackIcon="volunteer_activism"
-                className="w-full h-72 sm:h-96 md:h-[480px] object-cover object-center"
+                className="w-full h-72 sm:h-96 md:h-[480px] object-cover object-[center_30%]"
               />
               <div className="hidden md:block absolute inset-0 bg-gradient-to-t from-primary via-primary/75 to-transparent pointer-events-none" />
 
