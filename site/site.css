@@ -94,7 +94,8 @@ footer{background:var(--deep);color:#fff;padding:48px 0 60px}footer .two{align-i
 #lang{width:auto;min-height:44px;padding:6px 10px;background:#ffffff14;color:#fff;border-color:#ffffff66;font-size:16px;font-weight:600;flex:none}#lang option{color:#231417;background:#fff}
 .top .wrap{max-width:1500px}
 html:not([lang=en]) :is(h1,h2,h3,.play,.pay){letter-spacing:0;line-height:1.28}html:not([lang=en]) h1{font-size:clamp(36px,5vw,64px)}html:not([lang=en]) h2{font-size:clamp(28px,3.2vw,42px)}html:not([lang=en]) .lead{line-height:1.6}
-html:not([lang=en]) :is(.btn,.flag,.brand,.facts dt,.ladder li,.day b,.split span){line-height:1.35}html:not([lang=en]) .row .btn{white-space:normal}html:not([lang=en]) .top .btn{display:none}
+html:not([lang=en]) :is(.btn,.flag,.brand,.facts dt,.ladder li,.day b,.split span){line-height:1.35}html:not([lang=en]) .row .btn{white-space:normal}html:not([lang=en]) .top .btn{display:none}html:not([lang=en]) .day b{font-size:21px}
+@media(max-width:560px){html:not([lang=en]) .ladder li{font-size:16px;padding:14px 12px}}
 h1,h2,h3,p,li,a,dt,dd,summary,figcaption,b{overflow-wrap:break-word}
 
 @media(max-width:1340px){.top nav{display:none;position:absolute;inset:100% 0 auto;background:var(--deep);flex-direction:column;gap:0;padding:4px 20px 16px;border-top:1px solid #ffffff2b}.top nav.open{display:flex}.menu{display:block}}
