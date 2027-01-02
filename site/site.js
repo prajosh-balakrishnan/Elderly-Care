@@ -7,7 +7,7 @@ $('#lang').addEventListener('change',e=>{location.href=e.target.value});
 const c=$('#count');
 if(c){const tick=()=>{const left=Math.max(0,start-now());
  if(!left){c.hidden=true;document.querySelectorAll('[data-after]').forEach(e=>{e.textContent=e.dataset.after});return}
- const h=Math.floor(left/36e5);c.innerHTML=`<b>${Math.floor(h/24)}</b> days <b>${h%24}</b> hours to go`;c.hidden=false;setTimeout(tick,60000)};tick()}
+ const h=Math.floor(left/36e5);c.innerHTML=`<b>${Math.floor(h/24)}</b> ${T.days} <b>${h%24}</b> ${T.hours}`;c.hidden=false;setTimeout(tick,60000)};tick()}
 const f=$('#form');
 if(f){const err=$('#err'),box=$('#ready');
  f.addEventListener('submit',e=>{e.preventDefault();const v=Object.fromEntries([...new FormData(f)].map(([k,x])=>[k,String(x).trim()])),age=+v.age;
