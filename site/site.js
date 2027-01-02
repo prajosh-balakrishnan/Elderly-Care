@@ -3,6 +3,8 @@ const T=window.T||{},$=s=>document.querySelector(s),start=new Date('2027-01-06T0
 const nav=$('#nav'),menu=$('#menu');
 menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?T.close:T.menu});
 nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded',false);menu.textContent=T.menu}});
+const top=$('.top'),bar=$('.top .wrap'),fit=()=>{top.classList.remove('slim');if(bar.scrollWidth>bar.clientWidth+1)top.classList.add('slim')};
+fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts)document.fonts.ready.then(fit);
 $('#lang').addEventListener('change',e=>{location.href=e.target.value});
 const c=$('#count');
 if(c){const tick=()=>{const left=Math.max(0,start-now());
